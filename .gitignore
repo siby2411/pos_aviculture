@@ -1,0 +1,6 @@
+error_*.log
+.env
+config_db.php
+vendor/
+database/backup.sql
+*.sql
